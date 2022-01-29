@@ -1,3 +1,7 @@
+# Table of content
+[test1](#Testing-title)
+[test2](##sub-title)
+
 # Testing title
 ## sub-title
 Here is my documentation
