@@ -1,6 +1,6 @@
 # Table of content
-[test1](#Testing-title)
-[test2](##sub-title)
+1. [test1](#Testing-title)
+1. [test2](##sub-title)
 
 # Testing title
 ## sub-title
